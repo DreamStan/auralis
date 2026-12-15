@@ -1,0 +1,3 @@
+[submodule "3rd-src/BUI"]
+	path = 3rd-src/BUI
+	url = https://github.com/ppmpreetham/BUI
